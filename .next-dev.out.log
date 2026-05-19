@@ -1,0 +1,67 @@
+
+> boomtown-site@0.1.0 dev
+> next dev --turbopack
+
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.192:3000
+✓ Ready in 1094ms
+
+ GET / 200 in 1266ms (next.js: 320ms, application-code: 946ms)
+ GET / 200 in 330ms (next.js: 14ms, application-code: 316ms)
+ GET / 200 in 334ms (next.js: 6ms, application-code: 328ms)
+ GET / 200 in 593ms (next.js: 17ms, application-code: 576ms)
+ GET / 200 in 515ms (next.js: 11ms, application-code: 504ms)
+✓ Compiled in 182ms
+ GET / 200 in 944ms (next.js: 258ms, application-code: 686ms)
+ GET / 200 in 345ms (next.js: 13ms, application-code: 332ms)
+ GET / 200 in 1105ms (next.js: 6ms, application-code: 1099ms)
+ GET / 200 in 938ms (next.js: 57ms, application-code: 881ms)
+✓ Compiled in 469ms
+ GET / 200 in 2.0s (next.js: 686ms, application-code: 1325ms)
+ GET / 200 in 708ms (next.js: 83ms, application-code: 625ms)
+ GET / 200 in 400ms (next.js: 10ms, application-code: 390ms)
+ GET /manifest.webmanifest 200 in 380ms (next.js: 310ms, application-code: 71ms)
+ GET / 200 in 831ms (next.js: 5ms, application-code: 826ms)
+ GET /manifest.webmanifest 200 in 53ms (next.js: 23ms, application-code: 30ms)
+ GET / 200 in 564ms (next.js: 6ms, application-code: 558ms)
+ GET /manifest.webmanifest 200 in 147ms (next.js: 70ms, application-code: 77ms)
+ GET / 200 in 1076ms (next.js: 7ms, application-code: 1069ms)
+✓ Compiled in 291ms
+ GET / 200 in 6.7s (next.js: 402ms, application-code: 6.3s)
+ GET / 200 in 11.7s (next.js: 1890ms, application-code: 9.9s)
+ GET / 200 in 3.7s (next.js: 1082ms, application-code: 2.6s)
+ GET / 200 in 2.7s (next.js: 1010ms, application-code: 1678ms)
+ GET /manifest.webmanifest 200 in 296ms (next.js: 262ms, application-code: 34ms)
+ GET /? 200 in 3.4s (next.js: 7ms, application-code: 3.4s)
+ GET /manifest.webmanifest 200 in 50ms (next.js: 26ms, application-code: 24ms)
+ GET / 200 in 1074ms (next.js: 16ms, application-code: 1058ms)
+✓ Compiled in 286ms
+ GET / 200 in 1885ms (next.js: 569ms, application-code: 1316ms)
+ GET / 200 in 985ms (next.js: 20ms, application-code: 965ms)
+ GET / 200 in 983ms (next.js: 222ms, application-code: 761ms)
+ GET / 200 in 492ms (next.js: 10ms, application-code: 482ms)
+✓ Compiled in 363ms
+ GET /manifest.webmanifest 200 in 457ms (next.js: 422ms, application-code: 36ms)
+ GET / 200 in 3.3s (next.js: 24ms, application-code: 3.3s)
+ GET /manifest.webmanifest 200 in 65ms (next.js: 29ms, application-code: 36ms)
+✓ Compiled in 522ms
+ GET /manifest.webmanifest 200 in 57ms (next.js: 19ms, application-code: 38ms)
+ GET / 200 in 1055ms (next.js: 11ms, application-code: 1044ms)
+ GET /manifest.webmanifest 200 in 57ms (next.js: 32ms, application-code: 25ms)
+ GET / 200 in 974ms (next.js: 10ms, application-code: 963ms)
+✓ Compiled in 172ms
+ GET / 200 in 1731ms (next.js: 676ms, application-code: 1055ms)
+ GET / 200 in 706ms (next.js: 12ms, application-code: 694ms)
+ GET / 200 in 709ms (next.js: 207ms, application-code: 501ms)
+ GET / 200 in 314ms (next.js: 12ms, application-code: 303ms)
+ GET / 200 in 2.7s (next.js: 10ms, application-code: 2.7s)
+ GET /manifest.webmanifest 200 in 211ms (next.js: 181ms, application-code: 30ms)
+ GET / 200 in 936ms (next.js: 7ms, application-code: 929ms)
+✓ Compiled in 162ms
+ GET / 200 in 1612ms (next.js: 603ms, application-code: 1009ms)
+ GET / 200 in 707ms (next.js: 175ms, application-code: 532ms)
+ GET / 200 in 716ms (next.js: 8ms, application-code: 708ms)
+ GET / 200 in 328ms (next.js: 15ms, application-code: 312ms)
+ GET /manifest.webmanifest 200 in 225ms (next.js: 202ms, application-code: 23ms)
+ GET /? 200 in 2.3s (next.js: 9ms, application-code: 2.3s)

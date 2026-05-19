@@ -1,0 +1,34 @@
+[browser] Image with src "/images/web/cafe-bar.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading (file://C:/Users/HOME PC/Documents/boomtown/site/.next/dev/static/chunks/node_modules_next_dist_115brz8._.js:2477:13)
+[browser] Image with src "/images/web/seafood.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading (file://C:/Users/HOME PC/Documents/boomtown/site/.next/dev/static/chunks/node_modules_next_dist_115brz8._.js:2477:13)
+[browser] Uncaught TypeError: chunk.reason.enqueueModel is not a function
+    at resolveModelChunk (file://C:/Users/HOME PC/Documents/boomtown/site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_0p3wegg._.js:979:54)
+    at processFullStringRow (file://C:/Users/HOME PC/Documents/boomtown/site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_0p3wegg._.js:2473:126)
+    at processFullBinaryRow (file://C:/Users/HOME PC/Documents/boomtown/site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_0p3wegg._.js:2393:9)
+    at processBinaryChunk (file://C:/Users/HOME PC/Documents/boomtown/site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_0p3wegg._.js:2502:221)
+    at progress (file://C:/Users/HOME PC/Documents/boomtown/site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_0p3wegg._.js:2676:20)
+    at AppRouter (file://C:/Users/HOME PC/Documents/boomtown/site/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:14618:54)
+    at ServerRoot (file://C:/Users/HOME PC/Documents/boomtown/site/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:15102:54)
+[browser] Uncaught TypeError: chunk.reason.enqueueModel is not a function
+    at resolveModelChunk (file://C:/Users/HOME PC/Documents/boomtown/site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_0p3wegg._.js:979:54)
+    at processFullStringRow (file://C:/Users/HOME PC/Documents/boomtown/site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_0p3wegg._.js:2473:126)
+    at processFullBinaryRow (file://C:/Users/HOME PC/Documents/boomtown/site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_0p3wegg._.js:2393:9)
+    at processBinaryChunk (file://C:/Users/HOME PC/Documents/boomtown/site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_0p3wegg._.js:2502:221)
+    at progress (file://C:/Users/HOME PC/Documents/boomtown/site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_0p3wegg._.js:2676:20)
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[browser] Uncaught TypeError: Cannot read properties of null (reading 'enqueueModel')
+    at resolveModelChunk (file://C:/Users/HOME PC/Documents/boomtown/site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_0p3wegg._.js:979:54)
+    at processFullStringRow (file://C:/Users/HOME PC/Documents/boomtown/site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_0p3wegg._.js:2473:126)
+    at processFullBinaryRow (file://C:/Users/HOME PC/Documents/boomtown/site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_0p3wegg._.js:2393:9)
+    at processBinaryChunk (file://C:/Users/HOME PC/Documents/boomtown/site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_0p3wegg._.js:2502:221)
+    at progress (file://C:/Users/HOME PC/Documents/boomtown/site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_0p3wegg._.js:2676:20)
+    at AppRouter (file://C:/Users/HOME PC/Documents/boomtown/site/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:14618:54)
+    at ServerRoot (file://C:/Users/HOME PC/Documents/boomtown/site/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:15102:54)
+[browser] Uncaught TypeError: Cannot read properties of null (reading 'enqueueModel')
+    at resolveModelChunk (file://C:/Users/HOME PC/Documents/boomtown/site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_0p3wegg._.js:979:54)
+    at processFullStringRow (file://C:/Users/HOME PC/Documents/boomtown/site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_0p3wegg._.js:2473:126)
+    at processFullBinaryRow (file://C:/Users/HOME PC/Documents/boomtown/site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_0p3wegg._.js:2393:9)
+    at processBinaryChunk (file://C:/Users/HOME PC/Documents/boomtown/site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_0p3wegg._.js:2502:221)
+    at progress (file://C:/Users/HOME PC/Documents/boomtown/site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_0p3wegg._.js:2676:20)
